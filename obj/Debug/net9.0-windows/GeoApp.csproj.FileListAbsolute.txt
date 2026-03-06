@@ -1,0 +1,14 @@
+E:\GeoCalculator-CI\GeoApp\bin\Debug\net9.0-windows\GeoApp.exe
+E:\GeoCalculator-CI\GeoApp\bin\Debug\net9.0-windows\GeoApp.deps.json
+E:\GeoCalculator-CI\GeoApp\bin\Debug\net9.0-windows\GeoApp.runtimeconfig.json
+E:\GeoCalculator-CI\GeoApp\bin\Debug\net9.0-windows\GeoApp.dll
+E:\GeoCalculator-CI\GeoApp\bin\Debug\net9.0-windows\GeoApp.pdb
+E:\GeoCalculator-CI\GeoApp\obj\Debug\net9.0-windows\GeoApp.GeneratedMSBuildEditorConfig.editorconfig
+E:\GeoCalculator-CI\GeoApp\obj\Debug\net9.0-windows\GeoApp.AssemblyInfoInputs.cache
+E:\GeoCalculator-CI\GeoApp\obj\Debug\net9.0-windows\GeoApp.AssemblyInfo.cs
+E:\GeoCalculator-CI\GeoApp\obj\Debug\net9.0-windows\GeoApp.csproj.CoreCompileInputs.cache
+E:\GeoCalculator-CI\GeoApp\obj\Debug\net9.0-windows\GeoApp.dll
+E:\GeoCalculator-CI\GeoApp\obj\Debug\net9.0-windows\refint\GeoApp.dll
+E:\GeoCalculator-CI\GeoApp\obj\Debug\net9.0-windows\GeoApp.pdb
+E:\GeoCalculator-CI\GeoApp\obj\Debug\net9.0-windows\GeoApp.genruntimeconfig.cache
+E:\GeoCalculator-CI\GeoApp\obj\Debug\net9.0-windows\ref\GeoApp.dll
