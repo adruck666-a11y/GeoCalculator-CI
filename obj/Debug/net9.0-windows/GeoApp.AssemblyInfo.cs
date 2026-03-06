@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GeoApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8c7c4f4aacda3f8328b770190a2859a64d4b494b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+68800f8d3d2942e62d4556673aba3fd37a65c584")]
 [assembly: System.Reflection.AssemblyProductAttribute("GeoApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GeoApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
