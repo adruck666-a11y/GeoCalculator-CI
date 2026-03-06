@@ -12,3 +12,4 @@ E:\GeoCalculator-CI\GeoApp\obj\Debug\net9.0-windows\refint\GeoApp.dll
 E:\GeoCalculator-CI\GeoApp\obj\Debug\net9.0-windows\GeoApp.pdb
 E:\GeoCalculator-CI\GeoApp\obj\Debug\net9.0-windows\GeoApp.genruntimeconfig.cache
 E:\GeoCalculator-CI\GeoApp\obj\Debug\net9.0-windows\ref\GeoApp.dll
+E:\GeoCalculator-CI\GeoApp\obj\Debug\net9.0-windows\GeoApp.sourcelink.json

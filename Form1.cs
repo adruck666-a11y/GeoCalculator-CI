@@ -1,9 +1,26 @@
-namespace GeoApp;
+using System;
+using System.Windows.Forms;
 
-public partial class Form1 : Form
+namespace GeoApp
 {
-    public Form1()
+    public partial class Form1 : Form
     {
-        InitializeComponent();
+        Button btnRectangulo = new Button();
+
+        public Form1()
+        {
+            InitializeComponent();
+
+            btnRectangulo.Text = "Rectángulo";
+            btnRectangulo.Top = 50;
+            btnRectangulo.Left = 50;
+
+            btnRectangulo.Click += (s,e) =>
+            {
+                new FormRectangulo().ShowDialog();
+            };
+
+            Controls.Add(btnRectangulo);
+        }
     }
 }
